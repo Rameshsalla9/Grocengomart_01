@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite"  thread-count="5" parallel="tests">
+
+
+  <test thread-count="5" name="Adactin">
+  
+ <parameter name="browsers" value="chrome"></parameter>
+ <parameter name="url" value="https://adactinhotelapp.com/"></parameter>
+    <classes>
+      <class name="ParallelTest.cococarttest"/>
+      <!-- <class name="ParallelTest.AdacinHotelParallel"/>-->
+    </classes>
+  </test> <!-- Test -->
+
+
+  <test thread-count="5" name="cococart">
+  
+   <parameter name="browsers" value="firefox"></parameter>
+ <parameter name="url" value="https://cococart.in/"></parameter>
+    <classes>
+      <!--<class name="ParallelTest.cococarttest"/>-->
+      <class name="ParallelTest.AdacinHotelParallel"/>
+    </classes>
+  </test> <!-- Test -->
+
+</suite> <!-- Suite -->

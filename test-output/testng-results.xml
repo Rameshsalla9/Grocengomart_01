@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-09T12:05:14 IST" name="Suite" finished-at="2025-12-09T12:05:14 IST" duration-ms="102">
+    <groups>
+    </groups>
+    <test started-at="2025-12-09T12:05:14 IST" name="Test" finished-at="2025-12-09T12:05:14 IST" duration-ms="102">
+      <class name="com_Adactin_TestCases.loginFunction">
+        <test-method is-config="true" signature="openapplication()[pri:0, instance:com_Adactin_TestCases.loginFunction@1f2586d6]" started-at="2025-12-09T12:05:07 IST" name="openapplication" finished-at="2025-12-09T12:05:14 IST" duration-ms="6954" status="FAIL">
+          <exception class="java.util.MissingResourceException">
+            <message>
+              <![CDATA[Can't find bundle for base name Data.properties, locale en_IN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.util.MissingResourceException: Can't find bundle for base name Data.properties, locale en_IN
+at java.base/java.util.ResourceBundle.throwMissingResourceException(ResourceBundle.java:2059)
+at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1697)
+at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1600)
+at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1555)
+at java.base/java.util.ResourceBundle.getBundle(ResourceBundle.java:861)
+at com_Adactin_BaseClass.base_class.openapplication(base_class.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.util.MissingResourceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openapplication -->
+        <test-method signature="loginTests()[pri:0, instance:com_Adactin_TestCases.loginFunction@1f2586d6]" started-at="2025-12-09T12:05:14 IST" name="loginTests" finished-at="2025-12-09T12:05:14 IST" duration-ms="0" status="SKIP">
+          <exception class="java.util.MissingResourceException">
+            <message>
+              <![CDATA[Can't find bundle for base name Data.properties, locale en_IN]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.util.MissingResourceException: Can't find bundle for base name Data.properties, locale en_IN
+at java.base/java.util.ResourceBundle.throwMissingResourceException(ResourceBundle.java:2059)
+at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1697)
+at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1600)
+at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1555)
+at java.base/java.util.ResourceBundle.getBundle(ResourceBundle.java:861)
+at com_Adactin_BaseClass.base_class.openapplication(base_class.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.util.MissingResourceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTests -->
+        <test-method is-config="true" signature="close()[pri:0, instance:com_Adactin_TestCases.loginFunction@1f2586d6]" started-at="2025-12-09T12:05:15 IST" name="close" finished-at="2025-12-09T12:05:15 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- com_Adactin_TestCases.loginFunction -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
